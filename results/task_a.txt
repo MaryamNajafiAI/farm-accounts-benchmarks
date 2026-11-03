@@ -1,0 +1,9 @@
+task A: farms=9295, with_2022_book=8259, features_next_year=52, folds=5, zero_income_2024=93
+setting|model|mae_log|mae_log_sd|r2_log|mdape_pct|within_10pct
+next year: 2023 book|persistence (2024 = 2023)|0.352|0.024|0.636|17.0|29.2
+next year: 2022 and 2023 books|gradient-boosted trees, change from 2023|0.301|0.022|0.648|12.0|43.6
+nowcast: + first 3 months of 2024|gradient-boosted trees, change from the reference|0.270|0.021|0.730|11.3|46.3
+nowcast: + first 6 months of 2024|known months + rest of 2023 (reference)|0.277|0.021|0.737|13.9|35.1
+nowcast: + first 6 months of 2024|gradient-boosted trees, change from the reference|0.230|0.020|0.817|9.3|52.7
+nowcast: + first 9 months of 2024|known months + rest of 2023 (reference)|0.199|0.022|0.814|8.8|55.4
+nowcast: + first 9 months of 2024|gradient-boosted trees, change from the reference|0.164|0.014|0.896|7.0|62.6

@@ -1,0 +1,29 @@
+task B: payments=2140187, train=1527264, test_sample=187704, test_with_prediction=11829, classes=247, farms_sample=877, farms_with_prediction=113, test_sample_seen_payee=145521, test_sample_new_payee=42183, candidates_per_payment=16.9, candidate_recall_validation=95.7
+model|evaluation|payments|top1|top5
+most frequent item code|sample clients, July 2024 to December 2025|187704|35.1|nan
+the farm's previous code for the same payee|sample clients, July 2024 to December 2025|187704|78.4|nan
+linear model: statement text, amount, date|sample clients, July 2024 to December 2025|187704|65.2|82.8
+text model with the coding history (re-ranker)|sample clients, July 2024 to December 2025|187704|83.9|93.9
+text model with the coding history (re-ranker)|of which payees the farm has paid before|145521|90.5|97.3
+text model with the coding history (re-ranker)|of which new payees|42183|61.3|82.1
+software's own suggestion|payments with a stored prediction|11829|77.5|87.3
+text model with the coding history (re-ranker)|payments with a stored prediction|11829|89.6|96.9
+ablation|evaluation|payments|top1|top5
+1 text model: statement text only|sample clients|187704|63.6|82.0
+1 text model: statement text only|payees the farm has paid before|145521|67.8|86.3
+1 text model: statement text only|new payees|42183|49.1|67.2
+2 text model: statement text, amount and date|sample clients|187704|65.2|82.8
+2 text model: statement text, amount and date|payees the farm has paid before|145521|69.3|86.7
+2 text model: statement text, amount and date|new payees|42183|51.3|69.5
+3 re-ranker without text scores (farm and cross-farm history)|sample clients|187704|82.3|93.2
+3 re-ranker without text scores (farm and cross-farm history)|payees the farm has paid before|145521|89.9|97.0
+3 re-ranker without text scores (farm and cross-farm history)|new payees|42183|56.1|80.1
+4 re-ranker: text model + this farm's history|sample clients|187704|83.9|93.8
+4 re-ranker: text model + this farm's history|payees the farm has paid before|145521|90.5|97.2
+4 re-ranker: text model + this farm's history|new payees|42183|61.2|82.0
+5 re-ranker: text model + cross-farm payee history|sample clients|187704|68.3|89.3
+5 re-ranker: text model + cross-farm payee history|payees the farm has paid before|145521|73.0|93.0
+5 re-ranker: text model + cross-farm payee history|new payees|42183|52.2|76.4
+6 full re-ranker|sample clients|187704|83.9|93.9
+6 full re-ranker|payees the farm has paid before|145521|90.5|97.3
+6 full re-ranker|new payees|42183|61.3|82.1

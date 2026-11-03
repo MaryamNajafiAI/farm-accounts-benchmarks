@@ -1,0 +1,5 @@
+# Confidential inputs and labelled samples never leave the data holder's environment.
+data/
+*.xlsx
+__pycache__/
+.DS_Store

@@ -1,0 +1,9 @@
+entity-resolution evaluation: er_annotation_sample.xlsx
+stratum|population|labelled|same|different|unsure|missing|rate|ci_low|ci_high
+P1 normalisation|113840|57|57|0|3|0|100.0|93.7|100.0
+P2 fuzzy|9448|47|47|0|13|0|100.0|92.4|100.0
+P3 brand/rename|15883|52|51|1|8|0|98.1|89.9|99.7
+S1 similarity >= 92||46|43|3|14|0|93.5|82.5|97.8
+S2 similarity 85-92||43|28|15|17|0|65.1|50.2|77.6
+precision of all merged spellings (weighted by stratum size)|139171|||||||99.8||
+P rates = precision of the merges; S rates = share of near-miss pairs that are the same party (missed merges).
