@@ -1,5 +1,9 @@
 # Farm accounts dataset from Ireland: benchmark and evaluation code
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-176B70?style=flat-square)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/license-MIT-555?style=flat-square)](LICENSE)
+[![Paper: under review](https://img.shields.io/badge/paper-under%20review-555?style=flat-square)](#farm-accounts-dataset-from-ireland-benchmark-and-evaluation-code)
+
 This repository holds the code for the benchmark experiments and for the evaluation of the partner-name
 resolution in the paper
 
